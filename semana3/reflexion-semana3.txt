@@ -1,0 +1,7 @@
+Considero que Git es una herramienta muy importante en el desarrollo de proyectos porque nos permite llevar un control claro y organizado de todos los cambios que se hacen en el código. 
+Durante el proceso de aprendizaje he notado que trabajar sin un sistema de control de versiones si nos puede generar muchos problemas o inconvenientes, 
+especialmente cuando varios compañeros trabajamos en el mismo proyecto, y pues Git nos facilita el trabajo colaborativo y nos ayuda a mantener un historial de cada modificación realizada. 
+Nos permite recuperar versiones anteriores si llegase a ocurrir algún error lo cual brinda más seguridad al momento de programar. 
+Considero que la trazabilidad es importante porque permite identificar quién hizo cada cambio y en qué momento se realizó. 
+Otra ventaja es que plataformas como GitHub ayudan a respaldar los proyectos y compartirlos fácilmente. 
+Opino que es bastante importante aprender a usar Git, ya que es una buena manera de prepararme mejor para el entorno laboral como futura ingeniera de software. 
